@@ -27,7 +27,7 @@ the [ocaml.org sandbox repo](https://github.com/ocamllabs/sandbox-ocaml.org/issu
 logo, especially regarding the font, so there are now several options to 
 consider.  Please look at the images on the 
 [ocaml.org GitHub wiki](https://github.com/ocaml/ocaml.org/wiki/Draft-OCaml-Logos) and then leave your feedback on 
-[issue #16](https://github.com/ocamllabs/sandbox-ocaml.org/issues/16).
+[issue #16 on the sandbox repo](https://github.com/ocamllabs/sandbox-ocaml.org/issues/16).
 
 2. **Site design** - Please do give feedback on the design and any glitches 
 you notice. Text on each of the new landing pages is still an initial draft 
