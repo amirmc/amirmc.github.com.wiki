@@ -15,7 +15,7 @@ shorturl: http://bit.ly/14AYZBF
 There is a work-in-progress site at 
 [ocaml-redesign.github.io](http://ocaml-redesign.github.io), where we've 
 been developing both the tools and design for the new ocaml.org pages.  This 
-has allows us to test our tools and fix issues before we consider merging 
+allows us to test our tools and fix issues before we consider merging 
 changes upstream.
 
 There is a more detailed post coming about all the design work to date and 
