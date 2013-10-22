@@ -1,4 +1,4 @@
-If you're starting from scratch, installation can take some time so it's best to get as much done in advance as possible.  You'll need OCaml 4.01, OPAM (the package mananger) and a few libraries before Thursday.  If you have any issues, please email Amir.
+If you're starting from scratch, installation can take some time so it's best to get as much done in advance as possible.  You'll need OPAM (the package mananger), OCaml 4.01 (available through OPAM) and a few libraries before Thursday.  If you have any issues, please email Amir.
 
 * **OPAM**: Follow the instructions for your platform at http://opam.ocaml.org/doc/Quick_Install.html  
 OPAM requires OCaml so hopefully the relevant dependencies will kick in and you'll get OCaml too (most likely version 3.12).  You can get a cup of coffee while you wait. After installation, run `opam init` to initialise OPAM.
