@@ -12,4 +12,10 @@ Just run the following (and get more coffee):
     $ eval `opam config env`
 ```
 
-* **Libraries**: For the workshop you will need to check that you have the following installed: `libffi`, `pcre` and `pkg-config`.  This will depend on your platform so on a Mac with homebrew I would do `brew install libffi pcre pkg-config` or on Debian or Ubuntu `apt-get install libffi-dev`.  After this, two OCaml packages it's worth installing in advance are `core` and `js_of_ocaml` so simply run `opam install core js_of_ocaml` (OPAM will take care of the dependencies). The rest we can get on the day!
+* **Libraries**: For the workshop you will need to check that you have the following installed: `libffi`, `pcre` and `pkg-config`.  This will depend on your platform so on a Mac with homebrew I would do `brew install libffi pcre pkg-config` or on Debian or Ubuntu `apt-get install libffi-dev`.  After this, two OCaml packages it's worth installing in advance are `core` and `js_of_ocaml` so simply run 
+```text
+    $ opam install core js_of_ocaml
+
+```
+
+OPAM will take care of the dependencies). The rest we can get on the day!
