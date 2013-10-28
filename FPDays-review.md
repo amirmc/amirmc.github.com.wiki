@@ -1,4 +1,4 @@
-Last Thursday a bunch of us from OCaml Labs team gave an OCaml tutorial at 
+Last Thursday a bunch of us from the OCaml Labs team gave an OCaml tutorial at 
 the [FPDays][] conference (an event for people interested in Functional 
 Programming).  [Jeremy][] and I led the session with [Leo][], [David][] and 
 [Philippe][] helping everyone progress and dealing with questions.
@@ -22,14 +22,14 @@ rough plan was as following:
 0. *Installation/Intro* - We checked that people had been able to follow the 
 [installation instructions][install-info], which we'd sent them in advance. 
 We also handed out copies of the book and made sure folks were comfortable 
-with OPAM.
+with [OPAM][].
 
 1. *Hello world* - A light intro to get people familiar with the OCaml 
-syntax and installing packages with OPAM. This would help people to get 
+syntax and installing packages with OPAM. This would also help people to get 
 familiar with the toolchain, workflow and compilation.  
 
 2. *Monty Hall browser game* - Using [`js_of_ocaml`][js-ocaml], we wanted 
-people to create and run the [monty hall problem][monty-hall] in their 
+people to create and run the [Monty Hall problem][monty-hall] in their 
 browser.  This would give people a taste of some real world interaction by 
 having to deal with the DOM and interfaces.  If folks did well, they could 
 add code to keep logs of the game results.
@@ -44,10 +44,10 @@ client server interactions. If people wanted to do more, they could use
 
 We did manage to stick to the overall scheme as above and we think this is a 
 great base from which to improve future tutorials.  It has the really nice 
-benefit of having visual, interactive elements and being able to run things 
+benefit of having visual, interactive elements and the ability to run things 
 both in the browser as well as on the server is a great way to show the 
 versatility of OCaml.  `js_of_ocaml` is quite a mature tool and so it's 
-no surprise that it's used by companies such as Facebook (see the recent 
+no surprise that it's also used by companies such as Facebook (see the recent 
 [CUFP talk by Julien Verlaguet][fb-ocaml-cufp] - skip to [19:00][]).  
 
 We learned a lot from running this session so we've captured the good, the 
@@ -97,9 +97,9 @@ late arrivals.  This meant some pain getting things downloaded and running
 especially due to the wifi (see 'Ugly' below).  
 
 * A few of the people who *had* installed, didn't complete the instructions 
-fully but didn't realise until the morning of the session.  There was a good 
-suggestion about having some kind of test condition to run that would check 
-everything, so you'd know if you've missed something.
+fully but didn't realise this until the morning of the session.  There was a good 
+suggestion about having some kind of test to run that would check 
+everything, so you'd know if there was something missing.
 
 * We really should have had a cut-off where we told people to use VMs 
 instead of fixing installation issues and 10-15 minutes would have been 
@@ -120,12 +120,16 @@ morning probably didn't help.  It was especially tricky as all our
 mitigation plans seemed to revolve around at least having local connectivity.
 In any case, this problem only lasted for the morning session and was a 
 little better by the afternoon.  I'd definitely recommend a backup plan in 
-the case of complete wifi failure next time!
-
+the case of complete wifi failure next time!  One such plan that Leo got 
+started on was to put the repository and other information onto a flash drive 
+that could be shared with people.  We didn't need this in the end but it'll be 
+useful to have something like this prepared for next time.  If anyone fancies 
+donating a bunch of flash drives, I'll happily receive them!
 
 Overall, it was a great session and everyone left happy, having completed 
 most of the tutorial (and with a book!).  A few even continued at home 
-afterwards and got in touch to let us know that they got everything working.
+afterwards and [got in touch][clegg-tweet] to let us know that they got 
+everything working.
 It was a great session and thanks to [Mark][], [Jacqui][] and the rest of 
 the FPDays crew for a great conference!
 
@@ -150,3 +154,5 @@ the FPDays crew for a great conference!
 [19:00]: http://www.youtube.com/watch?feature=player_detailpage&v=gKWNjFagR9k#t=1149
 [Mark]: https://twitter.com/MarkDalgarno
 [Jacqui]: https://twitter.com/JacquiDDavidson
+[OPAM]: http://opam.ocaml.org
+[clegg-tweet]: https://twitter.com/richardclegg/status/393458073052139520
