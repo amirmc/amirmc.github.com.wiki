@@ -1,17 +1,3 @@
----
-layout: post
-title: "Review of the OCaml FPDays session"
-author: Amir Chaudhry
-date: 2013-10-28 12:00:00
-tags: [ocaml, ocamllabs]
-shorturl: http://amirchaudhry.com/
----
-{% include JB/setup %}
-
-{% assign image_folder = 'folder-of-images' %}
-{% assign number_of_images = 2 %}
-{% include amc/make_gallery %}
-
 Last Thursday a bunch of us from OCaml Labs team gave an OCaml tutorial at 
 the [FPDays][] conference (an event for people interested in Functional 
 Programming).  [Jeremy][] and I led the session with [Leo][], [David][] and 
