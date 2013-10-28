@@ -46,7 +46,7 @@ We did manage to stick to the overall scheme as above and we think this is a
 great base from which to improve future tutorials.  It has the really nice 
 benefit of having visual, interactive elements and being able to run things 
 both in the browser as well as on the server is a great way to show the 
-versatility of OCaml.  `js_of_ocaml` is quite a mature library and so it's 
+versatility of OCaml.  `js_of_ocaml` is quite a mature tool and so it's 
 no surprise that it's used by companies such as Facebook (see the recent 
 [CUFP talk by Julien Verlaguet][fb-ocaml-cufp] - skip to [19:00][]).  
 
