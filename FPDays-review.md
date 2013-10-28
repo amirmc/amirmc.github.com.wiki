@@ -1,7 +1,6 @@
-
 Last Thursday a bunch of us from OCaml Labs team gave an OCaml tutorial at 
 the [FPDays][] conference (an event for people interested in Functional 
-Programming).  Jeremy and I led the session with [Leo][], [David][] and 
+Programming).  [Jeremy][] and I led the session with [Leo][], [David][] and 
 [Philippe][] helping everyone progress and dealing with questions.
 
 It turned out to be by far the *most popular session* at the conference with 
@@ -58,9 +57,9 @@ time we do this.  I've incorporated the feedback from the attendees as well
 as our own thoughts below.
 
 
-## Things we learnt
+### Things we learnt
 
-### The Good
+#### The Good
 
 * Most people really did follow the install instructions beforehand. This 
 made things so much easier on the day as we didn't have to worry about 
@@ -87,7 +86,7 @@ were having trouble locally.  Two people made use of this.
 well-received.
 
 
-### The Bad
+#### The Bad
 
 * In our excitement to get right into the exercises, we didn't really give 
 an overview of OCaml and its benefits.  A few minutes at the beginning would 
@@ -112,7 +111,7 @@ been a little awkward to do ad-hoc but in hindsight, it's a good thing to
 plan for.
 
 
-### The Ugly
+#### The Ugly
 
 * The only ugly part was the wifi.  It turned out that the room itself was a 
 bit of a dead-spot and that wasn't helped by 30ish devices trying to connect 
