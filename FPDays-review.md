@@ -129,7 +129,7 @@ afterwards and got in touch to let us know that they got everything working.
 It was a great session and thanks to [Mark][], [Jacqui][] and the rest of 
 the FPDays crew for a great conference!
 
-
+(Thanks to Jeremy, Leo, David and Philippe for contributions to this post)
 
 
 
