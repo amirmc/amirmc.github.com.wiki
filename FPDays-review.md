@@ -3,7 +3,7 @@ the [FPDays][] conference (an event for people interested in Functional
 Programming).  [Jeremy][] and I led the session with [Leo][], [David][] and 
 [Philippe][] helping everyone progress and dealing with questions.
 
-It turned out to be by far the *most popular session* at the conference with 
+It turned out to be by far the ***most popular session*** at the conference with 
 over 20 people all wanting to get to grips with OCaml!  An excellent turnout 
 and a great indicator of the interest that's out there, especially when you 
 offer a hands-on session to people.  This shouldn't be a surprise as we've 
