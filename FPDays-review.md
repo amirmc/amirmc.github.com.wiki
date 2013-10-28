@@ -1,9 +1,23 @@
+---
+layout: post
+title: "Review of the OCaml FPDays session"
+author: Amir Chaudhry
+date: 2013-10-28 12:00:00
+tags: [ocaml, ocamllabs]
+shorturl: http://amirchaudhry.com/
+---
+{% include JB/setup %}
+
+{% assign image_folder = 'folder-of-images' %}
+{% assign number_of_images = 2 %}
+{% include amc/make_gallery %}
+
 Last Thursday a bunch of us from OCaml Labs team gave an OCaml tutorial at 
 the [FPDays][] conference (an event for people interested in Functional 
 Programming).  [Jeremy][] and I led the session with [Leo][], [David][] and 
 [Philippe][] helping everyone progress and dealing with questions.
 
-It turned out to be by far the ***most popular session*** at the conference with 
+It turned out to be by far the *most popular session* at the conference with 
 over 20 people all wanting to get to grips with OCaml!  An excellent turnout 
 and a great indicator of the interest that's out there, especially when you 
 offer a hands-on session to people.  This shouldn't be a surprise as we've 
@@ -45,16 +59,16 @@ client server interactions. If people wanted to do more, they could use
 We did manage to stick to the overall scheme as above and we think this is a 
 great base from which to improve future tutorials.  It has the really nice 
 benefit of having visual, interactive elements and being able to run things 
-in the browser as well as the server is a great way to show the versatility 
-of OCaml.  `js_of_ocaml` is quite a mature library and so it's no surprise 
-that it's used by companies such as Facebook (see the recent 
+both in the browser as well as on the server is a great way to show the 
+versatility of OCaml.  `js_of_ocaml` is quite a mature library and so it's 
+no surprise that it's used by companies such as Facebook (see the recent 
 [CUFP talk by Julien Verlaguet][fb-ocaml-cufp] - skip to [19:00][]).  
 
 We learned a lot from running this session so we've captured the good, the 
 bad and the ugly below.  This is useful for anyone who'd like to run an 
-OCaml tutorial in the future and also also for us to be aware of, the next 
+OCaml tutorial in the future and also for us to be aware of the next 
 time we do this.  I've incorporated the feedback from the attendees as well 
-as our own thoughts below.
+as our own thoughts.
 
 
 ### Things we learnt
@@ -63,8 +77,8 @@ as our own thoughts below.
 
 * Most people really did follow the install instructions beforehand. This 
 made things so much easier on the day as we didn't have to worry about 
-compile times people getting board.  A few people had even got in touch with 
-me the night before to sort out installation problems.  
+compile times and people getting bored.  A few people had even got in touch 
+with me the night before to sort out installation problems.  
 
 * Many folks from OCaml Labs also came over to help people, which meant 
 no-one was waiting longer than around 10 seconds before getting help.  
@@ -74,10 +88,10 @@ be flexible and made it clear the aim was to get right into it.  Several
 folks told us that they really appreciated this loose (as opposed to rigid) 
 structure.  
 
-* We didn't spend any time lecturing them but instead got them right into 
-the code.  Having enough of a skeleton to get something interesting working 
-was also a big plus. People did progress from the early examples to the 
-later ones fairly well.
+* We didn't spend any time lecturing the room but instead got people right 
+into the code.  Having enough of a skeleton to get something interesting 
+working was a big plus in this regard. People did progress from the early 
+examples to the later ones fairly well.
 
 * We had a VM with the correct set up that we could log people into if they 
 were having trouble locally.  Two people made use of this.
