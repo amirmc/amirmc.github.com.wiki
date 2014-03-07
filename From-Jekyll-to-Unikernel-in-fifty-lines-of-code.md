@@ -155,7 +155,7 @@ to the Travis file so we have to encrypt it somehow.
 ### Sending Travis a private SSH key ###
 
 Travis supports [encrypted environment variables][travis-key]. Each
-repository has it's own public key and the [Travis gem][travis-gem] uses
+repository has its own public key and the [Travis gem][travis-gem] uses
 this public key to encrypt data, which you can add to your `.travis.yml`
 file for decryption by the worker.  This is meant for sending things like
 private API tokens and other small amounts of data. Trying to encrypt an SSH
