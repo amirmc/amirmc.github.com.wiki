@@ -1,4 +1,3 @@
-
 [Mirage][mirage] has reached a point where it's possible to easily set up
 end-to-end toolchains to build unikernels!  My first use-case is to be able
 to generate a unikernel which can serve my personal static site but to do it
@@ -89,7 +88,7 @@ The build instructions will be in the file `_mirage/travis.sh`, which we
 move to and trigger from the `.travis.yml` file.  The matrix enables us to
 have parallel builds for different environments and this one is very simple
 as it's only building two unikernels. One worker will create the Xen backend
-and another worker will crate the Unix backend. The `_mirage/travis.sh`
+and another worker will create the Unix backend. The `_mirage/travis.sh`
 script will clarify what each of these environments translates to.   We'll
 come back to the `DEPLOY` flag later on (it's not necessary yet).  Now that
 this file is set up, we can work on the build script itself.
