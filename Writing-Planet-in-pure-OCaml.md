@@ -115,7 +115,7 @@ for the moment and although there are many people out there who could knock
 out a working version of everything in a week or two, I'm not one of them
 (yet). There are a lot of ancillary things I expect to learn on the way,
 like packaging and improving my knowledge of Git and build systems. It may
-even be the case that others start work on parts of this ans ship things
+even be the case that others start work on parts of this and ship things
 sooner but that's great as I'll probably be able to use whatever they create
 and move further along the chain.
 
