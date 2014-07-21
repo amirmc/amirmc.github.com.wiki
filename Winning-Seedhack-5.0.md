@@ -3,10 +3,12 @@
 layout: post
 title: "Winning Seedhack 5.0"
 author: Amir Chaudhry
-date: 2014-07-22 12:00:00
-tags: [calender, cloud, hackathon, mirage, nymote, pics, seedcamp]
+date: 2014-07-23 12:00:00
+tags: [apps, calendar, centralisation, cloud, essay, fun,
+hackathon, internet of things, mirage, nymote, ownership, pics,
+project, seedcamp, software, startups, tech, website]
 description:
-shorturl: http://amirchaudhry.com/winning-seedhack-2014
+shorturl: http://amirchaudhry.com/winning-seedhack-5-2014
 ---
 {% include JB/setup %}
 -->
@@ -15,7 +17,7 @@ A couple of weeks ago, I took part in [Seedhack 5.0][seedhack], on the theme
 of life-logging. My team were overall winners with Clarity, our calendar
 assistant app. This post captures my experiences of what happened over the
 weekend, the process of how we built the app and the main things I learned.
-You won't find out what Clarity is until the end -- just like we did.
+You'll find out what Clarity is at the end -- just like we did.
 
 [seedhack]: http://seedhack.com
 
@@ -31,8 +33,8 @@ Vlad over Twitter.
 
 [![Tweets with Vlad](http://amirchaudhry.com/images/seedhack2014/seedhack2014-1.jpg)](https://twitter.com/vla_ve/statuses/485083697172185088)
 
-After pizza, those people with ideas, even if not fully formed, were invited to
-share them with the room. I came in to Seedhack with specific thoughts on
+After pizza, those people with ideas, even if not fully formed, were invited
+to share them with the room. I came in to Seedhack with specific thoughts on
 the kind of things I wanted to work on so I spoke about one of those.  
 
 
@@ -51,7 +53,7 @@ I call the MISO stack, which is analogous to the LAMP stack of old but
 is based on [Mirage OS][mirage-www].  With this stack, I'm putting together a
 system to help people create and run their own little piece of the cloud
 -- [Nymote][nymote]. The [introductory post][nymote-intro] and my post on
-"[the Internet of *my* Things][amc-iot]" has more detail on why I'm working
+'[The Internet of *my* Things][amc-iot]' has more detail on why I'm working
 on this. 
 
 For systems like this to be viable, we must be willing to trust them with
@@ -66,8 +68,8 @@ something over the weekend.
 Some readers may not be convinced but I like to recall a 1977 quote by Ken
 Olsen, Cofounder and CEO of Digital Equipment Corp., who said *"[There is no
 reason for any individual to have a computer in his home][olsen]."* We now
-carry computers in our pockets\*\*, so it's perfectly reasonable to me that
-we'll all have our own clouds one day.
+carry computers in our pockets (see footnote), so it's perfectly reasonable
+to me that we'll all have our own clouds one day.
 -->
 
 There was quite a bit of interest in the overall concept but what really
@@ -95,7 +97,7 @@ before.
 
 [Mani] - *Developer* - Freelance web dev (CMS and APIs), winner of multiple hackathons, currently studying at Sheffield University.
 
-[Vlad] - *Developer* - Started programming long ago and attended many competitions and hackathons. Currently studying Computer Science at the University of Southampton
+[Vlad] - *Developer* - Started programming long ago and attended many competitions and hackathons. Currently studying Computer Science at the University of Southampton.
 
 [João] - *Developer* - PhD in Theoretical Physics, Python enthusiast and moving into data science, currently doing data analysis at Potential.
 
@@ -109,7 +111,7 @@ before.
 [Jeremy]: http://jchui.me
 
 
-### Thick fog and ambiguity on Friday
+### Thick fog and ambiguity on Friday evening
 
 We had all decided to work together and we knew it would be on the problem
 of calendar management and analytics. We were fired up but it quickly became
@@ -140,7 +142,7 @@ go a little faster and taking breaks for food helped us keep our energy up.
 [![Mani grabbing falafel for dinner](http://amirchaudhry.com/images/seedhack2014/seedhack2014-2.jpg)](https://twitter.com/inthecompanyof/status/485463322020839424)
 
 There were a few occasions where I looked around the room and saw other
-teams with their heads down, headphones in and bashing away at keyboards
+teams with their heads down, headphones in, and bashing away at keyboards
 -- we hadn't even figured out what we were doing yet.
 Despite this, it was a great exercise because it allowed all of us to get a
 feel for what aspects each of us cared about most and it helped us form some
@@ -207,10 +209,10 @@ well as combining it with data from the various platform apps. Jeremy worked
 on the front-end of the site, while River and I began wireframing the UI and
 user flow through the site. 
 
-Once the development was well underway, I realised how superfluous 'the business
-guys' can be. It would have been easy to simply sit there and let everyone
-get on with it but there were other things River and I did while developers
-were writing code.
+Once the development was well underway, I realised how superfluous 'the
+business guys' can be. It would have been easy to simply sit there and let
+everyone get on with it but there were other things River and I did while
+developers were writing code.
 
 *Wireframing* - We spent time thinking about what a user would actually see
 and engage with once they visited the Clarity site. We made a lot of
@@ -253,11 +255,10 @@ about the story we wanted to tell the audience. In turn, that made it easier
 to think about the product development that *had* to be completed by Sunday.
 Especially in terms of a kick-ass demo.
 
-The Seedcamp team made sure we had enough snacks to keep us going.
-
 [![Popcorn and candyfloss](http://amirchaudhry.com/images/seedhack2014/seedhack2014-4.jpg)](https://twitter.com/mindeedly/status/485502064437780480)
 
-### Bright sunshine and achieving Clarity on Sunday
+
+### Bright sunshine and achieving Clarity on Sunday afternoon
 
 Development carried on through the night and we took a break to watch some
 sports via River's laptop -- at this point Clarity was actually logging this
@@ -265,9 +266,9 @@ and other events.
 The next morning, we reiterated what we needed to
 get done for the demo and I was pretty ruthless about practising the pitch.
 River and I practised endlessly while everyone else made sure the the
-technical pieces were working smoothly. We had a lot of moving parts and making
-sure they were glued together seamlessly was important. At this point, we
-knew what Clarity was and how to tell its story.
+technical pieces were working smoothly. We had a lot of moving parts and
+making sure they were glued together seamlessly was important.
+At this point, we knew what Clarity was and how to tell its story.
 
 
 ### Introducing Clarity
@@ -314,10 +315,12 @@ always up to date. It's easy to imagine a future where we might never have
 to add or edit events ourselves. 
 
 Clarity is a smart calendar assistant that understands the context around
-you, provides you with insight into your life and helps you seamlessly organise your
-future. You can find out more at [http://clarityapp.me](http://clarityapp.me)
+you, provides you with insight into your life and helps you seamlessly
+organise your future. You can find out more at
+[http://clarityapp.me](http://clarityapp.me)
 
 <script async class="speakerdeck-embed" data-id="c88770b0ef1801315b3b2e79871312e8" data-ratio="1.41436464088398" src="//speakerdeck.com/assets/embed.js"></script>
+
 
 ### Judging and announcements
 
@@ -327,7 +330,6 @@ waiting for the judges, prizes were announced and Clarity was declared the
 overall winner of Seedhack 5.0!
 
 <!--
-Photo gallery
 {% assign image_folder = 'seedhack2014-win' %}
 {% assign number_of_images = 11 %}
 {% include amc/make_gallery %}
@@ -361,11 +363,11 @@ building and the pitch never felt like it was rushed.
 pitch/demo and maybe a few additional questions. I made sure River and I
 practised *repeatedly* to get our time down to 3mins and ensure we getting
 across everything we wanted to.  The important thing with such a
-short amount of time, is that we were forced to *cut* things out as well as ensure
-we emphasised the main points. It was a ruthless exercise in saying 'no'.
-During the actual pitches, we realised everyone was taking longer (without
-repercussions), so I added an extra 30 seconds to cover the potential market
-sizes and business models.
+short amount of time, is that we were forced to *cut* things out as well as
+ensure we emphasised the main points. It was a ruthless exercise in saying
+'no'. During the actual pitches, we realised everyone was taking longer
+(without repercussions), so I added an extra 30 seconds to cover the
+potential market sizes and business models.
 
 **Leave artefacts** - After the pitches, we knew that we had to take the
 site down. It was built at high speed and in a way that ended up exposing
@@ -374,6 +376,7 @@ been somewhat easier to build something using faked data that we could
 happily share the URL to and leave online.  On the other hand, our demo
 would not have been half as compelling if we weren't running it real-time
 on live data.
+
 
 ### Looking to the future
 
