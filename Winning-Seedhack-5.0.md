@@ -1,17 +1,3 @@
-<!--
----
-layout: post
-title: "Winning Seedhack 5.0"
-author: Amir Chaudhry
-date: 2014-07-23 12:00:00
-tags: [apps, calendar, centralisation, cloud, essay, fun,
-hackathon, internet of things, mirage, nymote, ownership, pics,
-project, seedcamp, software, startups, tech, website]
-description:
-shorturl: http://amirchaudhry.com/winning-seedhack-5-2014
----
-{% include JB/setup %}
--->
 
 A couple of weeks ago, I took part in [Seedhack 5.0][seedhack], on the theme
 of life-logging. My team were overall winners with Clarity, our calendar
@@ -64,13 +50,6 @@ applications, I decided to talk about the contact management solution, since
 I happen to have wireframes and thought it might be simpler to implement
 something over the weekend. 
 
-<!--
-Some readers may not be convinced but I like to recall a 1977 quote by Ken
-Olsen, Cofounder and CEO of Digital Equipment Corp., who said *"[There is no
-reason for any individual to have a computer in his home][olsen]."* We now
-carry computers in our pockets (see footnote), so it's perfectly reasonable
-to me that we'll all have our own clouds one day.
--->
 
 There was quite a bit of interest in the overall concept but what really
 piqued my curiosity was that someone else presented some thoughts around
@@ -83,11 +62,6 @@ before.
 [nymote]: http://nymote.org
 [nymote-intro]: http://nymote.org/blog/2013/introducing-nymote/
 [amc-iot]: http://amirchaudhry.com/working-on-the-internet-of-my-things/
-
-[olsen]: http://www.snopes.com/quotes/kenolsen.asp
-[digital-natives]: http://www.brondbjerg.co.uk/blog/2014/06/building-the-next-generation-of-the-web/
-[smart-homes]: http://www.cambridgenetwork.co.uk/news/smart-homes-2013-nymote-org-comes-top-of-speaker-survey/
-
 
 ### The Clarity Team
 
@@ -329,12 +303,6 @@ did with calendar management. Several offered to be beta testers. After
 waiting for the judges, prizes were announced and Clarity was declared the
 overall winner of Seedhack 5.0!
 
-<!--
-{% assign image_folder = 'seedhack2014-win' %}
-{% assign number_of_images = 11 %}
-{% include amc/make_gallery %}
--->
-
 ### Things I learned
 
 Looking back, there were a lot of things we did which I think
@@ -395,17 +363,3 @@ To wrap things up, here's a victory selfie!
 [![Victory Selfie](http://amirchaudhry.com/images/seedhack2014/seedhack2014-7.jpg)](https://twitter.com/RiverTam57/status/485821694037458944)
 
 [seedcamp]: http://seedcamp.com/events/seedcamp-week-london/
-
-<!-- 
-****
-
-<p class="footnote">**Footnote: It's worth reading the
-<a href="http://www.snopes.com/quotes/kenolsen.asp">linked article</a> as
-the quote is usually taken out of context -- did you notice that I'm guilty
-of that too? :). Ken actually <strong>did</strong> understand the value of
-PCs and having them at home. What he was disputing was that we would have
-computers everywhere that would be running our lives. There's delicious
-irony here because that is <strong>exactly</strong> the promise of the
-Internet of Things and 'Big Data'. Systems that know us better than we know
-ourselves.</p>
--->
