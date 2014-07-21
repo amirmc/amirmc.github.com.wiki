@@ -97,7 +97,7 @@ before.
 
 [Vlad] - *Developer* - Started programming long ago and attended many competitions and hackathons. Currently studying Computer Science at the University of Southampton
 
-[Joao] - *Developer* - 
+[Joao] - *Developer* - PhD in Theoretical Physics, Python enthusiast and moving into data science, currently doing data analysis at Potential.
 
 [Jeremy] - *Designer* - Freelance UI/UX Designer, hackathon enthusiast, currently studying medicine at Sheffield University.
 
