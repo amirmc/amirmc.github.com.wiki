@@ -95,7 +95,7 @@ before.
 
 [Mani] - *Developer* - Freelance web dev (CMS and APIs), winner of multiple hackathons, currently studying at Sheffield University.
 
-[Vlad] - *Developer* - 
+[Vlad] - *Developer* - Started programming long ago and attended many competitions and hackathons. Currently studying Computer Science at the University of Southampton
 
 [Joao] - *Developer* - 
 
@@ -104,7 +104,7 @@ before.
 [Amir]: http://amirchaudhry.com
 [River]: http://twitter.com/rivertam57
 [Mani]: http://msingh.co
-[Vlad]: http://twitter.com/vla_ve
+[Vlad]: http://vladvelici.github.io
 [Joao]: http://linkedin.com/in/joaoaparicio
 [Jeremy]: http://jchui.me
 
