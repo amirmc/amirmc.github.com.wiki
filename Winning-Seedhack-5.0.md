@@ -93,7 +93,7 @@ before.
 
 [River] - *Product* - 
 
-[Mani] - *Developer* - 
+[Mani] - *Developer* - Freelance web dev (CMS and APIs), winner of multiple hackathons, currently studying at Sheffield University.
 
 [Vlad] - *Developer* - 
 
