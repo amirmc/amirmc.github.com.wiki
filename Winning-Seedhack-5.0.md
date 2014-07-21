@@ -99,7 +99,7 @@ before.
 
 [Joao] - *Developer* - 
 
-[Jeremy] - *Designer* - 
+[Jeremy] - *Designer* - Freelance UI/UX Designer, hackathon enthusiast, currently studying medicine at Sheffield University.
 
 [Amir]: http://amirchaudhry.com
 [River]: http://twitter.com/rivertam57
