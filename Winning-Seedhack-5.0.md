@@ -91,7 +91,7 @@ before.
 
 [Amir] - *Product* - Worked in several startups, product & programme management experience, currently a Post Doc at Cambridge University Computer Science dept.
 
-[River] - *Product* - Programme Manager at Dotforge Accelerator and lead organiser of StartupBus UK 2014
+[River] - *Product* - Programme Manager at Dotforge Accelerator and lead organiser of StartupBus UK 2014.
 
 [Mani] - *Developer* - Freelance web dev (CMS and APIs), winner of multiple hackathons, currently studying at Sheffield University.
 
