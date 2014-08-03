@@ -15,8 +15,8 @@
 | [IOCaml][] | [OCamlot][] | [Test/Travis][] | [0Install][] | [Recap][] |
 
 Additional possibilites:
+
 - [Docker][]
-- 
 
 
 [Overview]: #overview
