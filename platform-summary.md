@@ -1,5 +1,9 @@
 ***Links within the page are brittle - please be wary about what you edit.***
 
+****
+
+**Timeline for posts**
+
 | *Mon 11th*   | *Tue 12th*   | *Wed 13th* | *Thu 14th*   | *Fri 15th*     |
 | :----------: | :----------: | :--------: | :----------: | :------------: |
 | [Overview][] | [OPAM 1.2][] | [IDEs][]   | [OPAM Pin][] | [Assemblage][] |
@@ -62,20 +66,20 @@ each of the subsequent posts that are planned.
 
 ## Develop/Build
 
-#### IDEs
+### IDEs
 
 **Supporting** - *Fred and ??*  
 Improvements to tools that integrate with IDEs.
 Mainly Merlin but would be good to have at least one other item mentioned.
 
-#### OPAM Pin
+### OPAM Pin
 
 **Critical** - *Loius*  
 Improved pin workflow
   - template generation
   - pin and dev
 
-#### Assemblage
+### Assemblage
 
 **Critical** - *ThomasG & DanielB*  
   - merlin integration
@@ -86,13 +90,13 @@ Improved pin workflow
 This can give the example of producing Makefiles but also forward
 reference a future post that talks about Jenga roots.
 
-#### Ctypes
+### Ctypes
 
 **Supporting/Critical?** - *Jeremy*  
   - assemblage integration
   - how stub generation works (wrt build particularly)
 
-#### Jenga
+### Jenga
 
 **Supporting** - *Nick or Mark?*  
   - conceptual overview
@@ -101,9 +105,9 @@ reference a future post that talks about Jenga roots.
 This can back-reference the Assemblage post, which explains how the
 Jengaroot was created, and continue from there.
 
-### Publish
+## Publish
 
-#### OPAM PRs
+### OPAM PRs
 
 Post in two parts
 
@@ -119,9 +123,9 @@ Post in two parts
 - OPAM 1.2 - opam-publish
 - how to do (almost) everything in the above post automatically
 
-### Document
+## Document
 
-#### opam2web
+### opam2web
 
 **Critical** - *David Sheets*  
 - what it does now (how web pages are generated)
@@ -129,7 +133,7 @@ Post in two parts
   - inclusion of documentation, iocaml, test results, platform support matrix, etc.
 - style integration with ocaml.org (and maybe deeper integration)
 
-#### OPAM-doc
+### OPAM-doc
 
 **Critical** - *Leo*  
 - differences from ocamldoc
@@ -138,7 +142,7 @@ Post in two parts
 - inclusion of resources (images, videos, etc.)
 - integration with [Assemblage][]
 
-#### IOCaml
+### IOCaml
 
 **Supporting** - *Andy and Leo*  
 - introduction to iocaml
@@ -148,9 +152,9 @@ Post in two parts
 - integration with opam switches for ocaml/ocaml prs (future)
 
 
-### Testing
+## Test
 
-#### OCamlot
+### OCamlot
 
 **Critical** - *David Sheets and Anil*  
 - OCamlot front-end (computing opam requests from PR)
@@ -159,7 +163,7 @@ Post in two parts
 - computing reverse dependencies and rebuilding/retesting
 - testing with different sets of optional dependencies
 
-#### Test/Travis
+### Test/Travis
 
 Combination of two posts?
 
@@ -174,7 +178,7 @@ Combination of two posts?
 - support for exotic platforms
 - explain how the ssh key stuff works and why it's secure
 
-#### Docker
+### Docker
 
 **Supporting** - *Anil*  
 - background testing with Docker/Xen
@@ -182,9 +186,9 @@ Combination of two posts?
 - why we do it (strictly: why Anil does it)
 - why we need your help
 
-### Distribute
+## Distribute
 
-#### 0Install
+### 0Install
 
 **Supporting** - *ThomasL*  
 - `publish-end` - - 0install
