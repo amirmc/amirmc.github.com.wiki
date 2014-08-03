@@ -20,21 +20,21 @@ Additional possibilites:
 
 
 [Overview]: #overview
-[OPAM 1.2]: 
-[IDEs]: 
-[OPAM Pin]: 
-[Assemblage]: 
-[Ctypes]: 
-[Jenga]: 
-[OPAM PRs]: 
-[opam2web]: 
-[OPAM-doc]: 
-[IOCaml]: 
-[OCamlot]: 
-[Test/Travis]: 
-[0Install]: 
-[Recap]: 
-[Docker]: 
+[OPAM 1.2]: #opam-12
+[IDEs]: #ides
+[OPAM Pin]: #opam-pin
+[Assemblage]: #assemblage
+[Ctypes]: #ctypes
+[Jenga]: #jenga
+[OPAM PRs]: #opam-prs
+[opam2web]: #opam2web
+[OPAM-doc]: #opam-doc
+[IOCaml]: #iocaml
+[OCamlot]: #ocamlot
+[Test/Travis]: #testtravis
+[0Install]: #0install
+[Recap]: #recap
+[Docker]: #docker
 
 ****
 
