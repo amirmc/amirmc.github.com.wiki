@@ -42,7 +42,7 @@ Additional possibilites:
 
 #### Overview
 
-**Critical** - *Amir*
+**Critical** - *Amir*  
 Need at least one post as an overview, that covers the whole ethos
 and the workflow we are aiming for. This would later become the 
 entry point for people to catch up with platform work and future
@@ -50,13 +50,13 @@ posts can back-reference this one.  Amir can put together a draft.
 
 #### OPAM 1.2
 
-**Critical** - *Loius*
+**Critical** - *Loius*  
 Need an overview post on OPAM 1.2 features as these feed into
 each of the subsequent posts that are planned.
 
 #### Recap
 
-**Critical** - *Anil*
+**Critical** - *Anil*  
 - Last post of the series
 
 
@@ -64,20 +64,20 @@ each of the subsequent posts that are planned.
 
 #### IDEs
 
-**Supporting** - *Fred and ??*
+**Supporting** - *Fred and ??*  
 Improvements to tools that integrate with IDEs.
 Mainly Merlin but would be good to have at least one other item mentioned.
 
 #### OPAM Pin
 
-**Critical** - *Loius*
+**Critical** - *Loius*  
 Improved pin workflow
   - template generation
   - pin and dev
 
 #### Assemblage
 
-**Critical** - *ThomasG & DanielB*
+**Critical** - *ThomasG & DanielB*  
   - merlin integration
   - ctypes/cstubs integration
   - not a build system: it generates Makefiles, jengaroots (future), etc,
@@ -88,13 +88,13 @@ reference a future post that talks about Jenga roots.
 
 #### Ctypes
 
-**Supporting/Critical?** - *Jeremy*
+**Supporting/Critical?** - *Jeremy*  
   - assemblage integration
   - how stub generation works (wrt build particularly)
 
 #### Jenga
 
-**Supporting** - *Nick or Mark?*
+**Supporting** - *Nick or Mark?*  
   - conceptual overview
   - small examples
 
@@ -107,7 +107,7 @@ Jengaroot was created, and continue from there.
 
 Post in two parts
 
-**Critical** - *ThomasG and Anil*
+**Critical** - *ThomasG and Anil*  
 - OPAM 1.2 pull requests - `publish-begin`
 - how to submit to central opam repository
 - cloning the opam repository, starting from another package entry, generating checksums etc.
@@ -115,7 +115,7 @@ Post in two parts
 - squashing history
 - looking at the result of travis ci
 
-**Critical** - *ThomasG and Louis*
+**Critical** - *ThomasG and Louis*  
 - OPAM 1.2 - opam-publish
 - how to do (almost) everything in the above post automatically
 
@@ -123,7 +123,7 @@ Post in two parts
 
 #### opam2web
 
-**Critical** - *David Sheets*
+**Critical** - *David Sheets*  
 - what it does now (how web pages are generated)
 - flexible layers
   - inclusion of documentation, iocaml, test results, platform support matrix, etc.
@@ -131,7 +131,7 @@ Post in two parts
 
 #### OPAM-doc
 
-**Critical** - *Leo*
+**Critical** - *Leo*  
 - differences from ocamldoc
 - how to use it
 - iocaml integeration
@@ -140,7 +140,7 @@ Post in two parts
 
 #### IOCaml
 
-**Supporting** - *Andy and Leo*
+**Supporting** - *Andy and Leo*  
 - introduction to iocaml
 - introduction to iocaml/js
 - how to run/deploy them
@@ -152,7 +152,7 @@ Post in two parts
 
 #### OCamlot
 
-**Critical** - *David Sheets and Anil*
+**Critical** - *David Sheets and Anil*  
 - OCamlot front-end (computing opam requests from PR)
 - how it works now
 - what's missing from the current approach
@@ -163,12 +163,12 @@ Post in two parts
 
 Combination of two posts?
 
-**Critical** - *Louis*
+**Critical** - *Louis*  
 - OPAM 1.2 - new test depend/flag
 - explain the new feature
 - integration with ocamlot
 
-**Critical** - *Anil*
+**Critical** - *Anil*  
 - Travis coordination service to run platform tests
 - how it works now (testing ubuntu/osx)
 - support for exotic platforms
@@ -176,7 +176,7 @@ Combination of two posts?
 
 #### Docker
 
-**Supporting** - *Anil*
+**Supporting** - *Anil*  
 - background testing with Docker/Xen
 - how it works
 - why we do it (strictly: why Anil does it)
@@ -186,7 +186,7 @@ Combination of two posts?
 
 #### 0Install
 
-**Supporting** - *ThomasL*
+**Supporting** - *ThomasL*  
 - `publish-end` - - 0install
 - what it is
 - opam integration
