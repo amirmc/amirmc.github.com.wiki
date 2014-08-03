@@ -38,9 +38,9 @@ Additional possibilites:
 
 ****
 
-### Summary posts
+## Summary posts
 
-#### Overview
+### Overview
 
 **Critical** - *Amir*  
 Need at least one post as an overview, that covers the whole ethos
@@ -48,19 +48,19 @@ and the workflow we are aiming for. This would later become the
 entry point for people to catch up with platform work and future
 posts can back-reference this one.  Amir can put together a draft.
 
-#### OPAM 1.2
+### OPAM 1.2
 
 **Critical** - *Loius*  
 Need an overview post on OPAM 1.2 features as these feed into
 each of the subsequent posts that are planned.
 
-#### Recap
+### Recap
 
 **Critical** - *Anil*  
 - Last post of the series
 
 
-### Develop/Build
+## Develop/Build
 
 #### IDEs
 
