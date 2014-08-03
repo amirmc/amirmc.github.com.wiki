@@ -1,4 +1,4 @@
-**Links within this page are brittle - please be wary about what you edit.**
+***Links within the page are brittle - please be wary about what you edit.***
 
 | *Mon 11th*   | *Tue 12th*   | *Wed 13th* | *Thu 14th*   | *Fri 15th*     |
 | :----------: | :----------: | :--------: | :----------: | :------------: |
@@ -193,3 +193,128 @@ Combination of two posts?
 - mirage integration
 
 ****
+
+## Where do we put the blog posts ?
+- on github.io/platform... ?
+- on mirage ?
+- ...
+
+AC: Posts belong on the OCaml Labs website (could be federated in if people wish).
+
+*Anil*: Given the collaborative nature of the work, I feel we should start a blog on opam.ocaml.org, as the site is woefully underused now.  Can be mirrored on the OCL site.
+
+*Amir*: Agree on collaborative nature and I've changed my mind about posts on OCL site. However, we shouldn't be putting any blog-style content on opam.ocaml.org. I feel quite strongly that opam.ocaml.org should be just about the packages/compilers/information about OPAM. In time we want to fold this content into ocaml.org anyway. I'd rather do it on http://ocaml.org proper (somehow). Perhaps we can write articles at http://ocaml.org/platform/{something}?
+
+**Anil: Meta question**: where's the OPAM 1.2 beta announcement and release cycle fitting into the below?
+
+AC: Excellent question.
+
+## General philosophy
+
+ * focus on how things fit together, e.g. ctypes with assemblage, assemblage with jenga, opam with 0install
+ * avoid too many firm promises (aspirations are fine)
+ * these are tools that work together as part of the platform, not *the* tools that people are obliged to use (mostly).
+ * bullet lists are suggestions only
+ * *Anil*: should ensure we tell people how to get involved at every stage.
+
+## Week 0
+
+Need at least one post as an overview, that covers the whole ethos
+and the workflow we are aiming for. This would later become the 
+entry point for people to catch up with platform work and future
+posts can back-reference this one.  Amir can put together a draft.
+
+Also need an overview post on OPAM 1.2 features as these feed into
+each of the subsequent posts that are planned.
+
+## Week 1 (11-15 August)
+
+##### Develop: Merlin (Fred)
+
+##### CRITICAL - Develop: OPAM 1.2 - improved pin workflow (Louis)
+  - template generation
+  - pin and dev
+
+##### CRITICAL - Build: Assemblage (Thomas G / Daniel)
+  - merlin integration
+  - ctypes/cstubs integration
+  - not a build system: it generates Makefiles, jengaroots (future), etc,
+  - findlib integration
+
+##### Build/Develop: [Ctypes](http://openmirage.org/blog/modular-foreign-function-bindings) (Jeremy)
+  - assemblage integration
+  - how stub generation works (wrt build particularly)
+
+##### CRITICAL - Build: Jenga (Nick?)
+  - conceptual overview
+  - small examples
+
+
+## Week 2 (18-22 August)
+
+##### CRITICAL - Publish-begin: OPAM 1.2 - pull requests (Anil/ Thomas G)
+  - how to submit to central opam repository
+  - cloning the opam repository, starting from another package entry, generating checksums etc.
+  - pushing updates to same branch?
+  - squashing history
+  - looking at the result of travis ci
+
+##### CRITICAL - Publish: OPAM 1.2 - opam-publish (same as last post but automatic tool) (Thomas G / Louis)
+  - how to do (almost) everything in the previous post automatically
+
+##### CRITICAL - Document: OPAM2Web (David Sheets)
+  - what it does now (how web pages are generated)
+  - flexible layers (inclusion of documentation, iocaml, test results, platform support matrix, etc.)
+  - style integration with ocaml.org (and maybe deeper integration)
+
+##### CRITICAL - Document: OPAMdoc (Leo)
+  - differences from ocamldoc
+  - how to use it
+  - iocaml integeration
+  - inclusion of resources (images, videos, etc.)
+  - integration with assemblage
+
+##### Document: IOCaml (Andy / Leo)
+  - introduction to iocaml
+  - introduction to iocaml/js
+  - how to run/deploy them
+  - integration with opamdoc
+  - integration with opam switches for ocaml/ocaml prs (future)
+ 
+## Week 3 (25-29 August)
+
+##### CRITICAL - Testing: OCamlot front-end (computing opam requests from PR) (David Sheets / Anil)
+  - how it works now
+  - what's missing from the current approach
+  - computing reverse dependencies and rebuilding/retesting
+  - testing with different sets of optional dependencies
+
+##### CRITICAL - Testing: OPAM 1.2 - new test depend/flag (Louis)
+  - explain the new feature
+  - integration with ocamlot
+
+##### CRITICAL - Testing: travis coordination service to run platform tests (Anil)
+  - how it works now (testing ubuntu/osx)
+  - support for exotic platforms
+  - explain how the ssh key stuff works and why it's secure
+
+##### Testing: background testing with [Docker/Xen](http://anil.recoil.org/2013/11/15/docker-and-opam.html) (Anil)
+  - how it works
+  - why we do it (strictly: why Anil does it)
+  - why we need your help
+
+##### Publish-end: 0install (Thomas L)
+  - what it is
+  - opam integration
+  - mirage integration
+
+##### CRITICAL - Recap (Anil)
+  - how everything seamlessly fits together
+
+## Maybe not
+
+##### Iron (code review): Yaron?
+
+## maybe more
+
+##### OPAM new features (ask Louis)
