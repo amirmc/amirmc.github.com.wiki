@@ -1,1 +1,1 @@
-Sort post on Data Dealer Game
+Short post on Data Dealer Game (pull it out of the other post)
