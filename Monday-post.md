@@ -1,11 +1,14 @@
 ## Unikernels for everyone!
 
-Many people have now set up unikernels for blogs and simple services,
-documenting their experiences for others to follow.  If you'd like to get
-started there are now even more posts to follow that use different tools and
-target different deployment methods.  Below are summaries of some of the posts
-I found interesting and that will make it easier for you try out different
-ways of creating and deploying your unikernels.
+Many people have now set up unikernels for blogs, documenting their
+experiences for others to follow.  Even more important is that people are
+going beyond static sites to build unikernels that provide more complicated
+services and solve real-world problems.
+
+To help newcomers get started, there are now even more posts that that use
+different tools and target different deployment methods.  Below are summaries
+of some of the posts I found interesting and that will make it easier for you
+try out different ways of creating and deploying your unikernels.
 
 ### Unikernel blogs with MirageOS ###
 
@@ -49,7 +52,7 @@ with EC2.  Chris also wrote about the issue he had with clean urls (i.e
 serving `/about/index.html` when a user visits `/about/`) — he describes the
 things he tried out until he was finally able to fix it.  
 
-- *Chris's posts*
+- *Chris' posts*
   - *Setting up a unikernel* - ["About Not Found"][chris-unikernel]
   - *Deploying to Linode* - ["Hello Linode"][chris-linode]
 
@@ -107,6 +110,7 @@ see from the posts above, shared experiences help other people progress
 further and branch out into new areas. When you've had a chance to try
 something out please do share your experiences online! 
 
+<p class="footnote">This post also appears on the <a href="http://nymote.org/blog">Nymote blog</a>.</p>
 
 <!-- ===== LINKS ===== -->
 
