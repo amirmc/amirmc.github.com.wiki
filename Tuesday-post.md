@@ -3,9 +3,9 @@
 The [mission of Nymote][nymote-mission] is to enable the creation of resilient
 decentralised systems that incorporate privacy from the ground up, so that
 users retain control of their networks and data.  To achieve this, we
-reconsider all the old assumptions about how software is created in the
-context of the modern, networked environment.  Problems that will become even
-more pronounced as more devices and sensors find their way into our lives.
+reconsider all the old assumptions about how software is created in light of
+the problems of the modern, networked environment.  Problems that will become
+even more pronounced as more devices and sensors find their way into our lives.
 
 We want to make it simple for anyone to be able to run a piece of the cloud
 for their own purposes and the first three applications Nymote targets are
