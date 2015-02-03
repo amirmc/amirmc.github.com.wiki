@@ -19,9 +19,11 @@ served a static page and can begin playing the game immediately.
 The components I needed for the demo were:
 
 - Code for the 2048 game - I was able to lift code from a
-[tutorial last summer][thomas-fuconf].  In that session, attendees wrote the
-code in OCaml, which was then compiled into pure JavaScript (via js_of_ocaml).
-The result can run completely in the browser and only involves serving two
+[tutorial last summer][2048], which Daniel, Leo, Jeremy and Thomas all
+contributed to. It was also presented at [Functional Conf][fuconf-tut] in
+India (see the [IOCaml notebook][iocaml-book]).  Attendees wrote the code in
+OCaml, which was then compiled into pure JavaScript (via js_of_ocaml). The
+result can be run completely in the browser and only involves serving two
 files.
 
 - Code for making a static website - Since the game is completely self-
@@ -104,7 +106,9 @@ Overall, it was a great trip and I thoroughly recommend it if you've never
 been before!
 
 [fosdem2014]: http://nymote.org/blog/2014/fosdem-summary/
-[thomas-fuconf]: http://gazagnaire.org/fuconf14/
+[2048]: https://github.com/ocamllabs/2048-tutorial/
+[iocaml-book]: http://gazagnaire.org/fuconf14/
+[fuconf-tut]: http://booking.agilefaqs.com/functional-conf-2014#workshop-52-info
 [jekyll-unikernel]: http://amirchaudhry.com/unikernels-for-everyone/
 [blobs]: http://blobs.openmirage.org
 [fosdemo]: https://github.com/amirmc/fosdemo
