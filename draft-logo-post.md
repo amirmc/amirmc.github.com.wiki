@@ -1,3 +1,4 @@
+<!--
 ---
 layout: post
 title: "A logo for unikernels!"
@@ -8,6 +9,7 @@ description:
 shorturl: 
 ---
 {% include JB/setup %}
+-->
 
 # A logo for unikernels
 
